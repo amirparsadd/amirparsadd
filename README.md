@@ -1,5 +1,5 @@
-> The reason for my inactivity is that internet access has been cut off in Iran by the government
 # 💫 About Me:
-Hey 👋 I'm **Amirparsa**, a young and enthusiastic software developer from **Arak, Persia** 🦁. I currently focus on **Fullstack Web Development** 👨‍💻.
+Hey 👋 I'm **Amirparsa**, a young and enthusiastic software developer from Iran.
+
 - 📫 You can reach me at **amirparsab9@gmail.com**
 - ⚡ Fun fact **I started programming at 7 years old**
