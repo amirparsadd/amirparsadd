@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="name">
-  <title id="name">Amirparsa Baghdadi — Web Developer &amp; Startup Founder from Arak, Iran</title>
+  <title id="name">Amirparsa Baghdadi — Web Developer &amp; Startup Founder · FOSS enthusiast</title>
   <defs>
     <linearGradient id="gold" x1="0%" y1="0%" x2="95%" y2="30%">
       <stop stop-color="#ffab31" stop-opacity="0"/>
@@ -86,7 +86,7 @@
       <text x="60" y="156" fill="#faf8f3" textLength="678" lengthAdjust="spacingAndGlyphs" font-size="76" font-weight="700" letter-spacing="-3.6">Amirparsa Baghdadi</text>
       <text x="64" y="212" fill="#c6c5c3" font-size="32" letter-spacing="-.5">Web Developer &amp; Startup Founder</text>
       <circle cx="70" cy="72" r="6" fill="#ffb535"/>
-      <text x="90" y="79" fill="#ffbf59" font-size="20" font-weight="600" letter-spacing="3">ARAK, IRAN</text>
+      <text x="90" y="79" fill="#ffbf59" font-size="20" font-weight="600" letter-spacing="3">FOSS ENTHUSIAST</text>
     </g>
   </g>
 </svg>
