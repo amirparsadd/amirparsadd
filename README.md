@@ -1,4 +1,6 @@
-[![Amirparsa Baghdadi — Web Developer & Startup Founder · FOSS enthusiast](header.svg)](https://amir-parsa.ir/)
+# Amirparsa Baghdadi
+
+**Web developer and startup founder**
 
 I’m into **startups** and **free and open source software (FOSS)**. I love getting a first version into people’s hands and seeing what they change when they have the source code.
 
